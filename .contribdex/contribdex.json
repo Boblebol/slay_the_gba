@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T15:12:49.002Z",
+  "generatedAt": "2026-12-15T15:16:29.558Z",
   "repo": {
     "provider": "github",
     "fullName": "Boblebol/slay_the_gba",
@@ -42,7 +42,7 @@
       "bio": "Creator of Slay the GBA — Slay the Spire 2 demake for Game Boy Advance.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10797812?v=4",
       "profileUrl": "https://github.com/Boblebol",
-      "currentScore": 5663,
+      "currentScore": 5735,
       "highestRarity": "gold",
       "cards": [
         {
@@ -214,7 +214,7 @@
       "bio": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/81847?v=4",
       "profileUrl": "https://github.com/claude",
-      "currentScore": 1259,
+      "currentScore": 1243,
       "highestRarity": "gold",
       "cards": [
         {

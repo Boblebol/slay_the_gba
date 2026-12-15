@@ -122,8 +122,8 @@ Version numbers follow the implementation tracker (`0.<whole%>.<patch>` → `1.0
 
 <!-- CONTRIBDEX:START -->
 <p align="center">
-  <a href="https://github.com/Boblebol"><img src="./.contribdex/chibi/boblebol.svg" width="84" alt="Boblebol (GOLD · 5663 pts)" /></a>
-  <a href="https://github.com/claude"><img src="./.contribdex/chibi/claude.svg" width="84" alt="Claude (GOLD · 1259 pts)" /></a>
+  <a href="https://github.com/Boblebol"><img src="./.contribdex/chibi/boblebol.svg" width="84" alt="Boblebol (GOLD · 5735 pts)" /></a>
+  <a href="https://github.com/claude"><img src="./.contribdex/chibi/claude.svg" width="84" alt="Claude (GOLD · 1243 pts)" /></a>
 </p>
 <p align="center"><sub><a href="https://github.com/Boblebol">@Boblebol</a> · <a href="https://github.com/claude">@claude</a></sub></p>
 <!-- CONTRIBDEX:END -->
