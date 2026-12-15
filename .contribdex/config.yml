@@ -1,0 +1,27 @@
+# ContribDex configuration — https://github.com/Boblebol/contribdex/blob/main/docs/USAGE.md
+theme:
+  preset: collector
+  mode: dark
+
+project:
+  name: Slay the GBA
+  tagline: Slay the Spire 2 demade for the Nintendo Game Boy Advance.
+  description: Five heroes, five cartridges, C++20 & Butano engine, 100% built with autonomous AI agents.
+  homepage: https://slay-the-gba.alexandre-enouf.fr/
+  highlights:
+    - 5 GBA Cartridges
+    - C++20 & Butano
+    - 100% Tracker
+  links:
+    - label: Website & ROMs
+      url: https://slay-the-gba.alexandre-enouf.fr/
+
+defaultType: colorless
+types:
+  Boblebol: darkness
+languageTypes:
+  cpp: darkness
+  c: darkness
+  python: water
+descriptions:
+  Boblebol: "Creator of Slay the GBA — Slay the Spire 2 demake for Game Boy Advance."

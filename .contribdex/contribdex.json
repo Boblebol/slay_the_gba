@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T15:12:49.002Z",
+  "repo": {
+    "provider": "github",
+    "fullName": "Boblebol/slay_the_gba",
+    "description": "",
+    "primaryLanguage": "HTML",
+    "stars": 0,
+    "url": "https://github.com/Boblebol/slay_the_gba",
+    "latestRelease": "v1.0.2"
+  },
+  "site": {
+    "theme": {
+      "preset": "collector",
+      "mode": "dark"
+    },
+    "project": {
+      "name": "Slay the GBA",
+      "tagline": "Slay the Spire 2 demade for the Nintendo Game Boy Advance.",
+      "description": "Five heroes, five cartridges, C++20 & Butano engine, 100% built with autonomous AI agents.",
+      "homepage": "https://slay-the-gba.alexandre-enouf.fr/",
+      "links": [
+        {
+          "label": "Website & ROMs",
+          "url": "https://slay-the-gba.alexandre-enouf.fr/"
+        }
+      ],
+      "highlights": [
+        "5 GBA Cartridges",
+        "C++20 & Butano",
+        "100% Tracker"
+      ]
+    }
+  },
+  "nextSerial": 11,
+  "contributors": {
+    "github:10797812": {
+      "id": "github:10797812",
+      "login": "Boblebol",
+      "name": "Boblebol",
+      "bio": "Creator of Slay the GBA — Slay the Spire 2 demake for Game Boy Advance.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10797812?v=4",
+      "profileUrl": "https://github.com/Boblebol",
+      "currentScore": 5663,
+      "highestRarity": "gold",
+      "cards": [
+        {
+          "serial": 1,
+          "rarity": "common",
+          "stage": 0,
+          "evolvesFrom": null,
+          "hp": 50,
+          "type": "darkness",
+          "scoreAtUnlock": 1,
+          "attacks": [
+            {
+              "name": "Patch Veil",
+              "cost": 2,
+              "damage": 50,
+              "metric": ""
+            },
+            {
+              "name": "Nightly Audit",
+              "cost": 2,
+              "damage": 110,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 16,
+            "prsMerged": 25,
+            "issuesClosed": 0,
+            "additions": 9818,
+            "deletions": 799
+          },
+          "unlockedAt": "2026-12-15T15:12:49.002Z",
+          "releaseTag": "v1.0.2"
+        },
+        {
+          "serial": 2,
+          "rarity": "holo",
+          "stage": 1,
+          "evolvesFrom": "Boblebol (Common)",
+          "hp": 90,
+          "type": "darkness",
+          "scoreAtUnlock": 30,
+          "attacks": [
+            {
+              "name": "Shadow Trace",
+              "cost": 2,
+              "damage": 60,
+              "metric": ""
+            },
+            {
+              "name": "Nightly Audit",
+              "cost": 3,
+              "damage": 130,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 16,
+            "prsMerged": 25,
+            "issuesClosed": 0,
+            "additions": 9818,
+            "deletions": 799
+          },
+          "unlockedAt": "2026-12-15T15:12:49.002Z",
+          "releaseTag": "v1.0.2"
+        },
+        {
+          "serial": 3,
+          "rarity": "prism",
+          "stage": 2,
+          "evolvesFrom": "Boblebol (Holo)",
+          "hp": 140,
+          "type": "darkness",
+          "scoreAtUnlock": 100,
+          "attacks": [
+            {
+              "name": "Patch Veil",
+              "cost": 2,
+              "damage": 70,
+              "metric": ""
+            },
+            {
+              "name": "Zero-Day Guard",
+              "cost": 3,
+              "damage": 160,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 16,
+            "prsMerged": 25,
+            "issuesClosed": 0,
+            "additions": 9818,
+            "deletions": 799
+          },
+          "unlockedAt": "2026-12-15T15:12:49.002Z",
+          "releaseTag": "v1.0.2"
+        },
+        {
+          "serial": 4,
+          "rarity": "apex",
+          "stage": 3,
+          "evolvesFrom": "Boblebol (Prism)",
+          "hp": 210,
+          "type": "darkness",
+          "scoreAtUnlock": 300,
+          "attacks": [
+            {
+              "name": "Shadow Trace",
+              "cost": 2,
+              "damage": 80,
+              "metric": ""
+            },
+            {
+              "name": "Zero-Day Guard",
+              "cost": 3,
+              "damage": 180,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 16,
+            "prsMerged": 26,
+            "issuesClosed": 0,
+            "additions": 10402,
+            "deletions": 847
+          },
+          "unlockedAt": "2026-12-15T15:12:49.002Z",
+          "releaseTag": "v1.0.2"
+        },
+        {
+          "serial": 5,
+          "rarity": "gold",
+          "stage": 4,
+          "evolvesFrom": "Boblebol (Apex)",
+          "hp": 340,
+          "type": "darkness",
+          "scoreAtUnlock": 5663,
+          "attacks": [
+            {
+              "name": "Patch Veil",
+              "cost": 2,
+              "damage": 90,
+              "metric": ""
+            },
+            {
+              "name": "Zero-Day Guard",
+              "cost": 3,
+              "damage": 180,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 310,
+            "prsMerged": 494,
+            "issuesClosed": 5,
+            "additions": 196351,
+            "deletions": 15983
+          },
+          "unlockedAt": "2026-12-15T15:12:49.002Z",
+          "releaseTag": "v1.0.2"
+        }
+      ]
+    },
+    "github:81847": {
+      "id": "github:81847",
+      "login": "claude",
+      "name": "Claude",
+      "bio": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?v=4",
+      "profileUrl": "https://github.com/claude",
+      "currentScore": 1259,
+      "highestRarity": "gold",
+      "cards": [
+        {
+          "serial": 6,
+          "rarity": "common",
+          "stage": 0,
+          "evolvesFrom": null,
+          "hp": 50,
+          "type": "lightning",
+          "scoreAtUnlock": 1,
+          "attacks": [
+            {
+              "name": "Live Reload",
+              "cost": 2,
+              "damage": 60,
+              "metric": ""
+            },
+            {
+              "name": "Bolt Bundle",
+              "cost": 2,
+              "damage": 70,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 29,
+            "prsMerged": 0,
+            "issuesClosed": 0,
+            "additions": 10773,
+            "deletions": 862
+          },
+          "unlockedAt": "2026-12-15T15:12:49.002Z",
+          "releaseTag": "v1.0.2"
+        },
+        {
+          "serial": 7,
+          "rarity": "holo",
+          "stage": 1,
+          "evolvesFrom": "Claude (Common)",
+          "hp": 90,
+          "type": "lightning",
+          "scoreAtUnlock": 30,
+          "attacks": [
+            {
+              "name": "Fast Lint",
+              "cost": 2,
+              "damage": 70,
+              "metric": ""
+            },
+            {
+              "name": "Turbo Surge",
+              "cost": 2,
+              "damage": 90,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 29,
+            "prsMerged": 0,
+            "issuesClosed": 0,
+            "additions": 10773,
+            "deletions": 862
+          },
+          "unlockedAt": "2026-12-15T15:12:49.002Z",
+          "releaseTag": "v1.0.2"
+        },
+        {
+          "serial": 8,
+          "rarity": "prism",
+          "stage": 2,
+          "evolvesFrom": "Claude (Holo)",
+          "hp": 140,
+          "type": "lightning",
+          "scoreAtUnlock": 100,
+          "attacks": [
+            {
+              "name": "Live Reload",
+              "cost": 2,
+              "damage": 80,
+              "metric": ""
+            },
+            {
+              "name": "Turbo Surge",
+              "cost": 2,
+              "damage": 120,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 46,
+            "prsMerged": 0,
+            "issuesClosed": 0,
+            "additions": 17113,
+            "deletions": 1369
+          },
+          "unlockedAt": "2026-12-15T15:12:49.002Z",
+          "releaseTag": "v1.0.2"
+        },
+        {
+          "serial": 9,
+          "rarity": "apex",
+          "stage": 3,
+          "evolvesFrom": "Claude (Prism)",
+          "hp": 210,
+          "type": "lightning",
+          "scoreAtUnlock": 300,
+          "attacks": [
+            {
+              "name": "Fast Lint",
+              "cost": 2,
+              "damage": 90,
+              "metric": ""
+            },
+            {
+              "name": "Turbo Surge",
+              "cost": 3,
+              "damage": 150,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 139,
+            "prsMerged": 0,
+            "issuesClosed": 0,
+            "additions": 51339,
+            "deletions": 4106
+          },
+          "unlockedAt": "2026-12-15T15:12:49.002Z",
+          "releaseTag": "v1.0.2"
+        },
+        {
+          "serial": 10,
+          "rarity": "gold",
+          "stage": 4,
+          "evolvesFrom": "Claude (Apex)",
+          "hp": 340,
+          "type": "lightning",
+          "scoreAtUnlock": 1259,
+          "attacks": [
+            {
+              "name": "Live Reload",
+              "cost": 2,
+              "damage": 90,
+              "metric": ""
+            },
+            {
+              "name": "Turbo Surge",
+              "cost": 3,
+              "damage": 170,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 585,
+            "prsMerged": 0,
+            "issuesClosed": 0,
+            "additions": 215454,
+            "deletions": 17231
+          },
+          "unlockedAt": "2026-12-15T15:12:49.002Z",
+          "releaseTag": "v1.0.2"
+        }
+      ]
+    }
+  }
+}
